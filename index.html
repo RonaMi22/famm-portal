@@ -115,6 +115,11 @@ textarea.refl{width:100%;font:inherit;font-size:16px;padding:10px;border-radius:
 .sign input[type=text]{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .sign label:first-child{display:flex;align-items:center;gap:8px}
 .gate button[disabled]{opacity:.6}
+.key .kg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:12px 0;padding:12px 0;border-top:1px solid var(--line)}
+.flow .fq{font-weight:700;margin:10px 0 6px}
+.flow .fh{font-weight:800;color:var(--rose);font-size:18px;margin-top:8px}
+.flow .fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.flow .fb{border-inline-start:6px solid;background:var(--bg);border-radius:10px;padding:10px 12px;margin:6px 0}
 </style>
 
 </head>
@@ -139,7 +144,7 @@ const L=[
 {n:6,d:"2027-04-08",t:"איך לשמור על הורמונים שמחים",s:"מה עוזר לבריאות ההורמונלית. המטרה היא מודעות, לא 100%."},
 {n:7,d:"2027-04-15",t:"אנרגטיקה של המחזור",s:"לעבוד, לאכול, להתעמל ולחיות לפי הקצב הפנימי שלך. לא נגדו."},
 {n:8,d:"2027-04-29",t:"שיעור מסכם",s:"פה אנחנו מסיימות ואתן מתחילות."}];
-const MAT={1:["anatomy"],2:["fluids","cervix"],3:["bbt","rules","summary"],5:["bleeding"]};
+const MAT={1:["anatomy"],2:["fluids","routine","cervix"],3:["bbt","rules","summary"],5:["bleeding"]};
 
 const app=document.getElementById('app');
 let C=null,NAME="";
@@ -160,7 +165,7 @@ const FILE=`<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const ub64=u=>{let s='';u.forEach(b=>s+=String.fromCharCode(b));return btoa(s)};
 async function unwrap(code,box){
- const pk=await crypto.subtle.importKey('raw',new TextEncoder().encode(code.trim().toUpperCase().replace(/[^A-Z0-9]/g,'')),'PBKDF2',false,['deriveKey']);
+ const pk=await crypto.subtle.importKey('raw',new TextEncoder().encode(code.normalize('NFC').trim().toUpperCase().replace(/[\s\-]/g,'')),'PBKDF2',false,['deriveKey']);
  for(const u of box.users){
   const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(u.salt),iterations:box.iter,hash:'SHA-256'},pk,{name:'AES-GCM',length:256},false,['decrypt']);
   try{const p=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(u.iv)},k,b64(u.ct));return JSON.parse(new TextDecoder().decode(p))}catch(e){}
