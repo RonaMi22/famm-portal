@@ -158,7 +158,7 @@ const STEPS=["צפיתי בהקלטה","קראתי את החומרים","עשי�
 const WSTEPS=["חתמתי על טופס ההסכמה","צפיתי בסרטון על האפליקציה","קראתי את המכתב ואת מילון המונחים"];
 const done=n=>store.get('l'+n,[]);
 const pct=()=>{let a=store.get('w',[]).length;L.forEach(l=>a+=done(l.n).length);return Math.round(a/(L.length*STEPS.length+3)*100)};
-const top=()=>`<header class="top"><div class="wrap"><img src="assets/logo.png" alt="לוגו רונה מריאמי"><a href="#home">הבית של הקורס</a><span class="sp"></span><a href="${ZOOM}">קישור לזום</a></div></header>`;
+const top=()=>`<header class="top"><div class="wrap"><img src="assets/logo.png" alt="לוגו רונה מריאמי"><a href="#home">הבית של הקורס</a><span class="sp"></span><a href="${ZOOM}">קישור לזום</a><a href="#logout" style="font-size:15px;font-weight:600;opacity:.85">יציאה</a></div></header>`;
 const FILE=`<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>`;
 
 // ---- crypto (AES-GCM, PBKDF2-SHA256) ----
@@ -181,11 +181,11 @@ let BOX=null;
 async function loadBox(){if(!BOX){const r=await fetch('content.enc.json',{cache:'no-cache'});BOX=await r.json()}return BOX}
 
 function gate(msg){
- app.innerHTML=`<div class="gate"><div><img src="assets/logo.png" alt="" width="96" height="96"><h1>ברוכה הבאה</h1><p>הקלידי את הקוד האישי שקיבלת ממני</p><form id="gf"><input id="gc" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="קוד אישי" placeholder="XXXX-XXXX"><br><button id="gb">כניסה</button></form><p id="ge" class="note" style="color:#f4d3bf">${msg||''}</p></div></div>`;
+ app.innerHTML=`<div class="gate"><div><img src="assets/logo.png" alt="" width="96" height="96"><h1>ברוכה הבאה</h1><p>הקלידי את הקוד האישי שקיבלת ממני</p><form id="gf"><input id="gc" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="קוד אישי" placeholder="XXXX-XXXX"><br><label style="display:inline-flex;gap:8px;align-items:center;margin-bottom:12px;min-height:44px"><input type="checkbox" id="gr" checked style="width:20px;height:20px;accent-color:#b5545c">זכרי אותי במכשיר הזה</label><br><button id="gb">כניסה</button></form><p id="ge" class="note" style="color:#f4d3bf">${msg||''}</p></div></div>`;
  document.getElementById('gf').onsubmit=async e=>{e.preventDefault();const b=document.getElementById('gb'),er=document.getElementById('ge');b.disabled=true;er.textContent='בודקת...';
   try{const box=await loadBox();const u=await unwrap(document.getElementById('gc').value,box);
    if(!u){er.textContent='הקוד לא נכון. נסי שוב, או כתבי לי';b.disabled=false;return}
-   C=await openBox(box,u.key);NAME=u.name;ss.set('famm-k',u.key);ss.set('famm-n',u.name);route()
+   C=await openBox(box,u.key);NAME=u.name;ss.set('famm-k',u.key);ss.set('famm-n',u.name);if(document.getElementById('gr').checked){try{localStorage.setItem('famm-k',u.key);localStorage.setItem('famm-n',u.name)}catch(x){}}route()
   }catch(x){er.textContent='משהו לא עבד. נסי לרענן את הדף';b.disabled=false}};
 }
 
@@ -243,6 +243,7 @@ function lesson(n){
  const f=document.getElementById('cif');
  if(f)f.onsubmit=e=>{e.preventDefault();let t=`שאלון מעקב, שיעור ${n}\nשם: ${NAME}\n`;C.ci.forEach((s,si)=>{t+=`\n${s[0]}\n`;s[1].forEach((q,qi)=>{const r=f.querySelector(`input[name="c${n}-${si}-${qi}"]:checked`),c=document.getElementById(`c${n}-${si}-${qi}-t`).value;if(r||c)t+=`• ${q} ${r?r.value:''}${c?' ('+c+')':''}\n`})});mark('l'+n,3);location.href=`https://wa.me/${WA}?text=${encodeURIComponent(t)}`};
 }
+function forget(){for(const k of ['famm-k','famm-n']){try{sessionStorage.removeItem(k);localStorage.removeItem(k)}catch(e){}}}
 function mark(key,i){const d=store.get(key,[]);if(!d.includes(i)){d.push(i);store.set(key,d)}const c=document.getElementById(key+'-'+i);if(c)c.checked=true}
 function bindCommon(){
  app.querySelectorAll('.check input').forEach(c=>c.onchange=()=>{const k=c.dataset.k;let d=store.get(k,[]).filter(x=>x!=+c.dataset.i);if(c.checked)d.push(+c.dataset.i);store.set(k,d)});
@@ -251,9 +252,10 @@ function bindCommon(){
 }
 
 async function route(){
- if(!C){const k=ss.get('famm-k');if(k){try{C=await openBox(await loadBox(),k);NAME=ss.get('famm-n')||''}catch(e){C=null}}}
+ if(!C){let k=ss.get('famm-k'),n=ss.get('famm-n');if(!k){try{k=localStorage.getItem('famm-k');n=localStorage.getItem('famm-n')}catch(e){}}if(k){try{C=await openBox(await loadBox(),k);NAME=n||''}catch(e){C=null;forget()}}}
  if(!C)return gate();
  const h=location.hash;
+ if(h==='#logout'){forget();C=null;history.replaceState(null,'',location.pathname);return gate('יצאת מהפורטל. אפשר להיכנס שוב עם הקוד')}
  if(h==='#welcome')welcome();
  else{const m=h.match(/^#lesson-(\d)$/);if(m&&L[m[1]-1]&&open(L[m[1]-1]))lesson(+m[1]);else home()}
  scrollTo(0,0);
