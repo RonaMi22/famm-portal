@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>הבית של הקורס: מודעות לפוריות</title>
+<meta name="claude:search" content="פורטל בעברית למשתתפות בקורס קבוצתי של מודעות לפוריות, עם כניסה בקוד אישי. כל שיעור בעמוד משלו עם הקלטה, חומרי קריאה, שאלון בדיקה עצמית, משימה שבועית ושאלון מעקב. בצבעי טורקיז עמוק וורוד עתיק, דומה לאזור חברות של קורס אונליין.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf5ee,#0f1d1c);--card:light-dark(#ffffff,#172b2a);--ink:light-dark(#22302f,#f1e9df);--soft:light-dark(#5b6766,#b9c4c2);
+--teal:light-dark(#1f5c5a,#1f5c5a);--rose:light-dark(#b5545c,#e08a90);--peach:light-dark(#f4d3bf,#3a2a26);--line:light-dark(#e8ddd0,#2a4241)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Assistant,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(32px,6vw,50px);font-weight:800}
+h2{font-size:clamp(24px,3.5vw,32px);font-weight:800}
+h3{font-size:20px;font-weight:800}
+a{color:var(--rose)}
+button,.btn{font:inherit;font-weight:700;border:0;border-radius:999px;padding:11px 22px;min-height:44px;cursor:pointer;background:var(--rose);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+button.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header.top{background:var(--teal);color:#fbf5ee}
+header.top .wrap{display:flex;align-items:center;gap:14px;padding-block:12px}
+header.top img{width:48px;height:48px}
+header.top a{color:#fbf5ee;text-decoration:none;font-weight:800;font-size:19px}
+header.top .sp{flex:1}
+.hero{background:var(--teal);color:#fbf5ee;padding:28px 0 60px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:30px;align-items:center}
+.hero p{font-size:19px;max-width:34em;color:#e7efe9}
+.next{background:#fbf5ee;color:#22302f;border-radius:22px;padding:22px}
+.next small{color:#b5545c;font-weight:800;font-size:15px}
+.next h3{margin-top:6px}
+.next .meta{color:#5b6766;margin-bottom:14px}
+.prog{margin-top:-34px}
+.pcard{background:var(--card);border-radius:22px;padding:20px 22px;box-shadow:0 6px 24px rgb(0 0 0/.06)}
+.bar{height:14px;background:var(--peach);border-radius:99px;overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--rose);border-radius:99px;transition:width .4s}
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:34px 0 50px}
+.lcard{background:var(--card);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);border:2px solid transparent}
+.lcard:hover{border-color:var(--rose)}
+.lcard .num{font-weight:800;color:var(--rose);font-size:15px}
+.lcard .date{color:var(--soft);font-size:15px}
+.lcard.locked{opacity:.55}
+.lcard.welcome{background:var(--peach)}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.gl div{background:var(--card);border-radius:16px;padding:14px 18px}
+.gl b{display:block;color:var(--rose);font-size:18px}
+#glq{font:inherit;font-size:16px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);width:min(360px,100%);background:var(--card);color:var(--ink);margin-bottom:14px}
+.lcard .st{margin-top:auto;font-size:15px;font-weight:700;color:var(--teal)}
+:root[data-theme=dark] .lcard .st{color:#8fd0c9}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lcard .st{color:#8fd0c9}}
+.lhero{background:var(--teal);color:#fbf5ee;padding:26px 0 34px}
+.lhero a{color:#f4d3bf}
+.lhero p{color:#e7efe9;max-width:40em}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:14px 0;position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}
+.tabs a{flex:none;padding:8px 16px;border-radius:99px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+section.blk{padding:34px 0;border-bottom:1px solid var(--line);scroll-margin-top:70px}
+.video{max-width:820px;aspect-ratio:16/9;background:#1f5c5a;border-radius:20px;display:grid;place-items:center;color:#fbf5ee;text-align:center;padding:20px}
+.video b{font-size:22px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.box{background:var(--card);border-radius:20px;padding:20px 22px}
+.box.peach{background:var(--peach)}
+.sum p{margin:0 0 .8em;max-width:42em}
+.sum ul{margin:0 0 1em;padding-inline-start:1.2em}
+.files{display:flex;flex-wrap:wrap;gap:10px}
+.file{background:var(--card);border-radius:16px;padding:14px 18px;display:flex;gap:12px;align-items:center;border:2px dashed var(--line)}
+.file svg{flex:none}
+.q{background:var(--card);border-radius:20px;padding:18px 20px;margin-bottom:14px}
+.q .opts{display:grid;gap:8px;margin-top:10px}
+.q .opts button{background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:14px;justify-content:flex-start;text-align:right;font-weight:600}
+.q .opts button.ok{border-color:#3d8b6e;background:light-dark(#e5f3ec,#1d3a30)}
+.q .opts button.no{border-color:var(--rose);background:light-dark(#f8e4e5,#3a2426)}
+.q .why{display:none;margin-top:10px;padding:12px 14px;border-radius:12px;background:var(--peach)}
+.q.done .why{display:block}
+.score{font-weight:800;font-size:20px;color:var(--rose)}
+.task{background:var(--rose);color:#fff;border-radius:22px;padding:24px}
+.task h2{color:#fff}
+.task ul{margin:0;padding-inline-start:1.2em}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden;margin-bottom:22px}
+th{background:var(--teal);color:#fbf5ee;text-align:right;padding:10px 12px;font-size:16px}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+td.yn{white-space:nowrap;width:1%}
+td.yn label{display:inline-flex;align-items:center;gap:4px;margin-inline-end:10px;min-height:44px}
+td input[type=text]{width:100%;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input[type=radio]{width:20px;height:20px;accent-color:#b5545c}
+.check{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.check label{color:var(--ink);display:flex;gap:8px;align-items:center;background:var(--card);border-radius:99px;padding:8px 16px;min-height:44px;font-weight:600}
+.check input{width:20px;height:20px;accent-color:#b5545c}
+.note{font-size:14px;color:var(--soft)}
+.gate{min-height:100vh;display:grid;place-items:center;background:var(--teal);color:#fbf5ee;padding:20px;text-align:center}
+.gate input{font:inherit;font-size:18px;padding:12px 16px;border-radius:14px;border:0;margin:14px 0;width:min(280px,100%);text-align:center}
+.out{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:15px;max-height:220px;overflow:auto;display:none;margin-top:12px}
+footer{padding:30px 0 50px;color:var(--soft);font-size:15px;text-align:center}
+@media(max-width:760px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}td.yn{white-space:normal}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+details.read{background:var(--card);border-radius:18px;margin-bottom:12px;border:2px solid var(--line)}
+details.read[open]{border-color:var(--rose)}
+details.read summary{cursor:pointer;display:flex;gap:12px;align-items:center;padding:14px 18px;min-height:44px;list-style:none}
+details.read summary::-webkit-details-marker{display:none}
+.rbody{padding:0 20px 20px;max-width:46em}
+.rbody img{max-width:100%;height:auto;border-radius:12px;margin:10px 0}
+.rbody table{font-size:15px}
+textarea.refl{width:100%;font:inherit;font-size:16px;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin:6px 0 12px}
+.seg{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.seg label{display:flex;gap:8px;align-items:center;background:var(--card);border-radius:99px;padding:8px 16px;min-height:44px;font-weight:700}
+.consent{max-height:420px;overflow:auto;margin-bottom:14px}
+.sign{display:grid;gap:12px;max-width:520px}
+.sign label{display:grid;gap:4px;font-weight:600}
+.sign input[type=text]{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.sign label:first-child{display:flex;align-items:center;gap:8px}
+.gate button[disabled]{opacity:.6}
+</style>
+
+</head>
+<body>
+<div id="app"></div>
+<footer>רונה מריאמי, מנחת מודעות לפוריות · שאלה? אני פה</footer>
+<script>
+{
+const CODE_HINT="";
+const WA="27791536418";
+const ZOOM="#";
+const FEEDBACK="https://docs.google.com/forms/d/e/1FAIpQLScpTyS1sZmqJA_mDQF2s1jqOYTeHgr90CuyRfmhl7IC_flzhg/viewform";
+const PREVIEW=true;
+
+// public: only the syllabus. Everything else is in content.enc
+const L=[
+{n:1,d:"2027-02-11",t:"אנטומיה ופיזיולוגיה",s:"שיעור החינוך המיני שלא קיבלנו מעולם. איך הגוף שלך עובד באמת, המחזור ההורמונלי, ומבוא לנוזלי צוואר הרחם."},
+{n:2,d:"2027-02-18",t:"נוזלי צוואר הרחם וצוואר הרחם",s:"הסימן הכי חשוב לפוריות שלנו. צוללות לנוזלים, ומכירות את צוואר הרחם שרובנו לא מכירות."},
+{n:3,d:"2027-02-25",t:"חום השחר וחוקים למניעה",s:"הסימן השלישי. איך מאשרות ביוץ, והחוקים למניעה."},
+{n:4,d:"2027-03-11",t:"וריאציות ומעבר על טבלאות",s:"איך נראים מחזורים תקינים ומה הופך אותם לפחות תקינים. עוברות על הטבלאות שלנו."},
+{n:5,d:"2027-03-25",t:"מניעה לשעת חירום, אמצעי חציצה וכוונות",s:"מה עושים כשהיה אופסי, ואיך לבחור בצורה מושכלת."},
+{n:6,d:"2027-04-08",t:"איך לשמור על הורמונים שמחים",s:"מה עוזר לבריאות ההורמונלית. המטרה היא מודעות, לא 100%."},
+{n:7,d:"2027-04-15",t:"אנרגטיקה של המחזור",s:"לעבוד, לאכול, להתעמל ולחיות לפי הקצב הפנימי שלך. לא נגדו."},
+{n:8,d:"2027-04-29",t:"שיעור מסכם",s:"פה אנחנו מסיימות ואתן מתחילות."}];
+const MAT={1:["anatomy"],2:["fluids","cervix"],3:["bbt","rules","summary"],5:["bleeding"]};
+
+const app=document.getElementById('app');
+let C=null,NAME="";
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('famm-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('famm-'+k,JSON.stringify(v))}catch(e){}}};
+const ss={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=d=>{const[y,m,dd]=d.split('-');return `${+dd}.${+m}`};
+const today=()=>{const t=new Date();return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`};
+const open=l=>PREVIEW||today()>=l.d;
+const STEPS=["צפיתי בהקלטה","קראתי את החומרים","עשיתי את השאלון","מילאתי שאלון מעקב"];
+const WSTEPS=["חתמתי על טופס ההסכמה","צפיתי בסרטון על האפליקציה","קראתי את המכתב ואת מילון המונחים"];
+const done=n=>store.get('l'+n,[]);
+const pct=()=>{let a=store.get('w',[]).length;L.forEach(l=>a+=done(l.n).length);return Math.round(a/(L.length*STEPS.length+3)*100)};
+const top=()=>`<header class="top"><div class="wrap"><img src="assets/logo.png" alt="לוגו רונה מריאמי"><a href="#home">הבית של הקורס</a><span class="sp"></span><a href="${ZOOM}">קישור לזום</a></div></header>`;
+const FILE=`<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>`;
+
+// ---- crypto (AES-GCM, PBKDF2-SHA256) ----
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const ub64=u=>{let s='';u.forEach(b=>s+=String.fromCharCode(b));return btoa(s)};
+async function unwrap(code,box){
+ const pk=await crypto.subtle.importKey('raw',new TextEncoder().encode(code.trim().toUpperCase().replace(/[^A-Z0-9]/g,'')),'PBKDF2',false,['deriveKey']);
+ for(const u of box.users){
+  const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(u.salt),iterations:box.iter,hash:'SHA-256'},pk,{name:'AES-GCM',length:256},false,['decrypt']);
+  try{const p=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(u.iv)},k,b64(u.ct));return JSON.parse(new TextDecoder().decode(p))}catch(e){}
+ }
+ return null;
+}
+async function openBox(box,keyB64){
+ const k=await crypto.subtle.importKey('raw',b64(keyB64),'AES-GCM',false,['decrypt']);
+ const p=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(box.iv)},k,b64(box.ct));
+ return JSON.parse(new TextDecoder().decode(p));
+}
+let BOX=null;
+async function loadBox(){if(!BOX){const r=await fetch('content.enc.json',{cache:'no-cache'});BOX=await r.json()}return BOX}
+
+function gate(msg){
+ app.innerHTML=`<div class="gate"><div><img src="assets/logo.png" alt="" width="96" height="96"><h1>ברוכה הבאה</h1><p>הקלידי את הקוד האישי שקיבלת ממני</p><form id="gf"><input id="gc" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="קוד אישי" placeholder="XXXX-XXXX"><br><button id="gb">כניסה</button></form><p id="ge" class="note" style="color:#f4d3bf">${msg||''}</p></div></div>`;
+ document.getElementById('gf').onsubmit=async e=>{e.preventDefault();const b=document.getElementById('gb'),er=document.getElementById('ge');b.disabled=true;er.textContent='בודקת...';
+  try{const box=await loadBox();const u=await unwrap(document.getElementById('gc').value,box);
+   if(!u){er.textContent='הקוד לא נכון. נסי שוב, או כתבי לי';b.disabled=false;return}
+   C=await openBox(box,u.key);NAME=u.name;ss.set('famm-k',u.key);ss.set('famm-n',u.name);route()
+  }catch(x){er.textContent='משהו לא עבד. נסי לרענן את הדף';b.disabled=false}};
+}
+
+function home(){
+ const nx=L.find(l=>l.d>=today())||L[L.length-1];
+ const first=NAME.split(' ')[0];
+ app.innerHTML=top()+`<div class="hero"><div class="wrap"><div><h1>היי ${esc(first)}, זה הבית שלך בקורס</h1><p>פה תמצאי את כל מה שצריך: ההקלטות, החומרים והשאלונים. אחרי כל שיעור את נכנסת, עוברת על החומר בקצב שלך, ובודקת שהכל ברור. ואם משהו לא ברור, אני פה.</p></div>
+ <div class="next"><small>השיעור הבא</small><h3>שיעור ${nx.n}: ${nx.t}</h3><div class="meta">יום חמישי ${fmt(nx.d)} · 19:00</div><a class="btn" href="${ZOOM}">כניסה לזום</a></div></div></div>
+ <div class="wrap prog"><div class="pcard"><b>ההתקדמות שלך</b><div class="bar"><i style="width:${pct()}%"></i></div><span class="note">${pct()}% מהקורס הושלם</span></div>
+ <div class="lessons"><a class="lcard welcome" href="#welcome"><span class="num">לפני שמתחילות</span><h3>ערכת ברוכה הבאה</h3><span>מכתב ממני, טופס הסכמה לחתימה, סרטון על האפליקציה, ומילון מונחים.</span><span class="st">${store.get('w',[]).length} מתוך 3 שלבים</span></a>${L.map(l=>{const o=open(l),c=done(l.n).length;return `<a class="lcard ${o?'':'locked'}" href="${o?'#lesson-'+l.n:'#home'}"><span class="num">שיעור ${l.n}</span><h3>${l.t}</h3><span class="date">${fmt(l.d)}</span><span>${l.s}</span><span class="st">${o?(c?`${c} מתוך ${STEPS.length} שלבים`:'פתוח'):'נפתח ב-'+fmt(l.d)}</span></a>`}).join('')}</div></div>`;
+}
+
+const checks=(key,list,d,skip)=>`<div class="check">${list.map((s,i)=>skip&&skip(i)?'':`<label><input type="checkbox" id="${key}-${i}" data-k="${key}" data-i="${i}" ${d.includes(i)?'checked':''}>${s}</label>`).join('')}</div>`;
+const reading=k=>{const r=C.read[k];return `<details class="read" id="rd-${k}"><summary><span>${FILE}</span><span><b>${esc(r.t)}</b><br><span class="note">לחצי לקריאה</span></span></summary><div class="rbody">${r.h}</div></details>`};
+const tabs=(h,list)=>`<nav class="tabs">${list.map(([id,t])=>`<a href="${h}" data-go="${id}">${t}</a>`).join('')}</nav>`;
+
+function welcome(){
+ app.innerHTML=top()+`<div class="lhero"><div class="wrap"><a href="#home">חזרה לבית</a><h1 style="margin-top:10px">ערכת ברוכה הבאה</h1><p>שמחה שאת פה. לפני השיעור הראשון: לקרוא את המכתב שלי, לחתום על טופס ההסכמה, לצפות בסרטון על האפליקציה, ולהכיר את המילים שנשתמש בהן כל הקורס.</p>${checks('w',WSTEPS,store.get('w',[]))}</div></div>
+ <div class="wrap">${tabs('#welcome',[['letter','מכתב ממני'],['forms','טופס הסכמה'],['app','סרטון האפליקציה'],['glossary','מילון מונחים']])}
+ <section class="blk" id="letter"><h2>מכתב ממני</h2>${reading('welcome-letter')}</section>
+ <section class="blk" id="forms"><h2>טופס גילוי והסכמה</h2><p>בחרי את הטופס שמתאים למטרה שלך, קראי, ומלאי בסוף. בלחיצה על שליחה הטופס החתום מגיע אליי בוואטסאפ.</p>
+ <div class="seg">${C.consent.map((f,i)=>`<label><input type="radio" name="cf" id="cf-${i}" value="${i}" ${i?'':'checked'}>${esc(f.label)}</label>`).join('')}</div><div id="cfbody"></div></section>
+ <section class="blk" id="app"><h2>איך עובדים עם האפליקציה</h2><div class="video"><div><b>סרטון על אפליקציית Read Your Body</b><br>כאן יופיע הסרטון</div></div></section>
+ <section class="blk" id="glossary"><h2>מילון מונחים</h2><p>אלה המילים שנשתמש בהן כל הקורס. לא צריך לזכור הכל עכשיו, תחזרי לפה מתי שצריך. חסר מונח? ספרי לי ואוסיף.</p><input id="glq" type="search" placeholder="חיפוש מונח" aria-label="חיפוש מונח"><div class="gl" id="gl">${C.gl.map(g=>`<div><b>${esc(g[0])}</b>${esc(g[1])}</div>`).join('')}</div></section></div>`;
+ const drawForm=()=>{const i=+document.querySelector('input[name=cf]:checked').value,f=C.consent[i];
+  document.getElementById('cfbody').innerHTML=`<div class="box consent">${f.h}</div><form id="cff" class="box sign"><label><input type="checkbox" id="cf-ok" required> קראתי והבנתי את הכתוב</label>
+  <label>שם מלא<input type="text" id="cf-name" required></label><label>תעודת זהות<input type="text" id="cf-id" inputmode="numeric" required></label><label>תאריך<input type="text" id="cf-date" value="${new Date().toLocaleDateString('he-IL')}"></label>
+  ${f.charts?`<div><b>אני מאשרת לרונה מריאמי להשתמש בטבלאות שלי באנונימיות לצורך לימוד</b><div class="seg"><label><input type="radio" name="cf-ch" value="כן">כן</label><label><input type="radio" name="cf-ch" value="לא">לא</label></div></div>`:''}
+  <label>חתימה (הקלידי את שמך המלא)<input type="text" id="cf-sig" required></label><button>שליחת הטופס החתום לרונה</button><p class="note" id="cf-note"></p></form>`;
+  document.getElementById('cff').onsubmit=e=>{e.preventDefault();const g=id=>document.getElementById(id).value.trim();const ch=document.querySelector('input[name=cf-ch]:checked');
+   const t=`${f.label}\nקראתי והבנתי את הכתוב: כן\nשם מלא: ${g('cf-name')}\nתעודת זהות: ${g('cf-id')}\nתאריך: ${g('cf-date')}\n${f.charts?`אישור שימוש בטבלאות באנונימיות: ${ch?ch.value:'לא סומן'}\n`:''}חתימה: ${g('cf-sig')}`;
+   const d=store.get('w',[]);if(!d.includes(0)){d.push(0);store.set('w',d);const c=document.getElementById('w-0');if(c)c.checked=true}
+   location.href=`https://wa.me/${WA}?text=${encodeURIComponent(t)}`};
+ };
+ document.querySelectorAll('input[name=cf]').forEach(r=>r.onchange=drawForm);drawForm();
+ document.getElementById('glq').oninput=e=>{const q=e.target.value.trim();document.querySelectorAll('#gl div').forEach(x=>x.style.display=!q||x.textContent.includes(q)?'':'none')};
+ bindCommon();
+}
+
+function lesson(n){
+ const l=L[n-1],full=n===2,mat=MAT[n]||[];
+ const T=[['rec','הקלטה'],['mat','חומרים'],['quiz','בדקי את עצמך'],['task','המשימה של השבוע']];if(n>=2)T.push(['ci','שאלון מעקב']);if(n===8)T.push(['fb','איך היה לך?']);
+ app.innerHTML=top()+`<div class="lhero"><div class="wrap"><a href="#home">חזרה לבית</a><h1 style="margin-top:10px">שיעור ${n}: ${l.t}</h1><p>${l.s}</p>${checks('l'+n,STEPS,done(n),i=>n<2&&i==3)}</div></div>
+ <div class="wrap">${tabs('#lesson-'+n,T)}
+ <section class="blk" id="rec"><div class="video"><div><b>ההקלטה של השיעור</b><br>כאן תופיע ההקלטה מזום אחרי השיעור</div></div></section>
+ <section class="blk sum" id="mat"><h2>חומרים לשיעור</h2>${full?`<h3>סיכום השיעור</h3>${C.sum2}`:''}${mat.length?`<div class="reads">${mat.map(reading).join('')}</div>`:(full?'':`<p class="note">החומרים יעלו לקראת השיעור.</p>`)}</section>
+ <section class="blk" id="quiz"><h2>בדקי את עצמך</h2>${full?`<p>שאלות קצרות, בלי ציון ובלי לחץ. זו בדיקה בשבילך, לראות מה ישב טוב ומה כדאי לחזור עליו.</p>`+C.quiz2.map((q,i)=>`<div class="q" id="q${i}"><b>${i+1}. ${q.q}</b><div class="opts">${q.o.map((o,j)=>`<button type="button" data-q="${i}" data-o="${j}">${o}</button>`).join('')}</div><div class="why">${q.w}</div></div>`).join('')+`<p class="score" id="score"></p>`:`<p class="note">השאלון ייפתח אחרי השיעור.</p>`}</section>
+ <section class="blk" id="task"><div class="task"><h2>המשימה של השבוע</h2>${full?C.task2:`<p>המשימה תעלה אחרי השיעור.</p>`}</div></section>
+ ${n>=2?`<section class="blk" id="ci"><h2>שאלון מעקב</h2><p>ממלאות אחרי כל שיעור. סמני כן או לא, והוסיפי הערה אם יש לך מה לשתף. בסוף לוחצות על שליחה, והתשובות מגיעות אליי.</p><form id="cif">${C.ci.map((s,si)=>`<table><thead><tr><th>${s[0]}</th><th>כן / לא</th><th>הערות</th></tr></thead><tbody>${s[1].map((q,qi)=>`<tr><td>${q}</td><td class="yn"><label><input type="radio" name="c${n}-${si}-${qi}" id="c${n}-${si}-${qi}-y" value="כן">כן</label><label><input type="radio" name="c${n}-${si}-${qi}" id="c${n}-${si}-${qi}-n" value="לא">לא</label></td><td><input type="text" id="c${n}-${si}-${qi}-t" aria-label="הערה"></td></tr>`).join('')}</tbody></table>`).join('')}<button>שליחה לרונה בוואטסאפ</button></form></section>`:''}
+ ${n===8?`<section class="blk" id="fb"><div class="box peach"><h2>איך היה לך?</h2><p>חשוב לי לשמוע הכל, מה עבד ומה פחות. זה לוקח כמה דקות.</p><a class="btn" href="${FEEDBACK}" target="_blank" rel="noopener">למילוי טופס המשוב</a></div></section>`:''}
+ </div>`;
+ bindCommon();
+ let right=0,ans=0;
+ app.querySelectorAll('.q .opts button').forEach(b=>b.onclick=()=>{const q=+b.dataset.q,o=+b.dataset.o,box=document.getElementById('q'+q);if(box.classList.contains('done'))return;box.classList.add('done');ans++;const k=C.quiz2[q].a;box.querySelectorAll('button').forEach((x,j)=>{if(j===k)x.classList.add('ok');else if(j===o)x.classList.add('no')});if(o===k)right++;if(ans===C.quiz2.length){document.getElementById('score').textContent=right===ans?`מדהים. ${right} מתוך ${ans}`:`${right} מתוך ${ans}. מה שלא ישב, תקראי שוב את ההסבר, ואם עדיין לא ברור, תשאלי אותי.`;mark('l'+n,2)}});
+ const f=document.getElementById('cif');
+ if(f)f.onsubmit=e=>{e.preventDefault();let t=`שאלון מעקב, שיעור ${n}\nשם: ${NAME}\n`;C.ci.forEach((s,si)=>{t+=`\n${s[0]}\n`;s[1].forEach((q,qi)=>{const r=f.querySelector(`input[name="c${n}-${si}-${qi}"]:checked`),c=document.getElementById(`c${n}-${si}-${qi}-t`).value;if(r||c)t+=`• ${q} ${r?r.value:''}${c?' ('+c+')':''}\n`})});mark('l'+n,3);location.href=`https://wa.me/${WA}?text=${encodeURIComponent(t)}`};
+}
+function mark(key,i){const d=store.get(key,[]);if(!d.includes(i)){d.push(i);store.set(key,d)}const c=document.getElementById(key+'-'+i);if(c)c.checked=true}
+function bindCommon(){
+ app.querySelectorAll('.check input').forEach(c=>c.onchange=()=>{const k=c.dataset.k;let d=store.get(k,[]).filter(x=>x!=+c.dataset.i);if(c.checked)d.push(+c.dataset.i);store.set(k,d)});
+ app.querySelectorAll('.tabs a').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go).scrollIntoView({behavior:'smooth'})});
+ app.querySelectorAll('textarea.refl').forEach((t,i)=>{const rd=t.closest('details'),id='refl-'+(rd?rd.id:'x')+'-'+i;t.id=id;t.value=store.get(id,'');t.oninput=()=>store.set(id,t.value)});
+}
+
+async function route(){
+ if(!C){const k=ss.get('famm-k');if(k){try{C=await openBox(await loadBox(),k);NAME=ss.get('famm-n')||''}catch(e){C=null}}}
+ if(!C)return gate();
+ const h=location.hash;
+ if(h==='#welcome')welcome();
+ else{const m=h.match(/^#lesson-(\d)$/);if(m&&L[m[1]-1]&&open(L[m[1]-1]))lesson(+m[1]);else home()}
+ scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+}
+
+</script>
+</body>
+</html>
